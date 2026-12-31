@@ -16,7 +16,7 @@
 
 <img src="https://raw.githubusercontent.com/MfarshidH/Project-Images/main/Personal-Introduction(PHP).png" width="190">
 
-<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Personal-Introduction</sub>
+<sub>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Personal-Introduction</sub>
 
 <div align="center">
 
